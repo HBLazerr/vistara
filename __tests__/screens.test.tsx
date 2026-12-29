@@ -103,6 +103,7 @@ test('welcome asks for access, then points to Settings once denied', async () =>
 test('home shows what is left and opens the deck', async () => {
   await show(<Index />);
   expect(screen.getByText('photos and videos left to review')).toBeTruthy();
+  expect(screen.getByLabelText('Vistara, for mom')).toBeTruthy();
   expect(screen.getByRole('button', { name: /^Similar shots/ })).toBeTruthy();
   await press(/^Videos/);
   expect(mockRouter.push).toHaveBeenCalledWith({ pathname: '/review', params: { scope: 'videos' } });

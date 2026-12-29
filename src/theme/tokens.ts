@@ -30,6 +30,8 @@ export const font = {
   body: 'Inter_400Regular',
   control: 'Inter_600SemiBold',
   mono: 'IBMPlexMono_400Regular',
+  /** Only for the "for mom" note in the wordmark. */
+  script: 'Caveat_500Medium',
 } as const;
 
 export const type = {

@@ -15,6 +15,7 @@ import type { IconName } from '@/ui/Icon';
 import { LinkRow } from '@/ui/Row';
 import { Message, Screen } from '@/ui/Screen';
 import { Txt } from '@/ui/Txt';
+import { Wordmark } from '@/ui/Wordmark';
 
 const CATEGORIES: { scope: Scope; title: string; icon: IconName }[] = [
   { scope: 'screenshots', title: 'Screenshots', icon: 'rectangle.dashed' },
@@ -109,7 +110,7 @@ export function Home() {
   return (
     <Screen>
       <View style={styles.top}>
-        <Txt variant="control">Vistara</Txt>
+        <Wordmark />
         <View style={{ flexDirection: 'row', gap: space.s }}>
           <IconButton icon="trash" label={`Bin, ${data.binned} items`} badge={data.binned} onPress={() => router.push('/bin')} />
           <IconButton icon="gearshape" label="Settings" onPress={() => router.push('/settings')} />

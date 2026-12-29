@@ -1,3 +1,4 @@
+import { Caveat_500Medium } from '@expo-google-fonts/caveat/500Medium';
 import { IBMPlexMono_400Regular } from '@expo-google-fonts/ibm-plex-mono/400Regular';
 import { Inter_400Regular } from '@expo-google-fonts/inter/400Regular';
 import { Inter_600SemiBold } from '@expo-google-fonts/inter/600SemiBold';
@@ -15,7 +16,7 @@ import { color } from '@/theme/tokens';
 
 export default function Layout() {
   const [fontsReady, fontError] = useFonts({
-    SpaceGrotesk_500Medium, SpaceGrotesk_600SemiBold, Inter_400Regular, Inter_600SemiBold, IBMPlexMono_400Regular,
+    SpaceGrotesk_500Medium, SpaceGrotesk_600SemiBold, Inter_400Regular, Inter_600SemiBold, IBMPlexMono_400Regular, Caveat_500Medium,
   });
   const level = useAccess((s) => s.level);
   const check = useAccess((s) => s.check);
