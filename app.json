@@ -1,13 +1,32 @@
 {
   "expo": {
-    "plugins": ["expo-router"],
+    "name": "Vistara",
+    "slug": "vistara",
+    "scheme": "vistara",
+    "version": "2.0.0",
+    "platforms": [
+      "ios"
+    ],
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101213",
+    "icon": "./assets/icon.png",
     "ios": {
-      "infoPlist": {
-        "NSPhotoLibraryUsageDescription": "This app needs access to your photos to help you quickly review and delete unwanted images."
-      }
+      "supportsTablet": false
     },
-    "android": {
-      "permissions": ["READ_MEDIA_IMAGES"]
-    }
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite",
+      "expo-video",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Vistara shows your photos and videos so you can decide what to keep and what to delete."
+        }
+      ],
+      "expo-status-bar",
+      "expo-image"
+    ]
   }
 }

@@ -1,11 +1,31 @@
-# Sample Snack app
+# Vistara
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+A fast camera-roll cleaner for iPhone. Swipe right to keep, left to bin, then delete the whole bin with one iOS prompt.
+Runs in Expo Go (SDK 58). Photos never leave the phone.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## Run it
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+    npm install
+    npx expo start
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+Scan the QR code with the iPhone camera, with Expo Go installed. In the app, Settings > Phone check tests library access on that phone.
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## Checks
+
+    npm run typecheck
+    npm test
+
+## Where things are
+
+- `src/app` screens, one file per route
+- `src/features` the deck, similar shots, streaks
+- `src/library` reading the photo library, filters, size estimates
+- `src/store` and `src/db` decisions, undo and the bin, saved in SQLite
+- `src/theme/tokens.ts` colours, type and spacing from `design.md`
+
+## Good to know
+
+- Nothing is deleted until you confirm the iOS prompt in the bin. Deleted items stay in Recently Deleted for up to 30 days.
+- iOS does not share file sizes, so space figures are estimates.
+- Review history is stored inside Expo Go. Deleting Expo Go deletes it.
+- Similar shots loads each photo it compares, which can download originals from iCloud. It only prepares the next few sets.
