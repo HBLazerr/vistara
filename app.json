@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "plugins": ["expo-router"],
+    "ios": {
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photos to help you quickly review and delete unwanted images."
+      }
+    },
+    "android": {
+      "permissions": ["READ_MEDIA_IMAGES"]
+    }
+  }
+}
